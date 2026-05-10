@@ -1,0 +1,156 @@
+/* ============================================
+   GazFazt - QR Page Styles
+   ============================================ */
+.qr-page { max-width: 600px; }
+
+.page-heading {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 24px;
+}
+
+.qr-main-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 32px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  margin-bottom: 28px;
+}
+
+.qr-card-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 28px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--gray-100);
+}
+
+.qr-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, var(--accent), #00b876);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.qr-user-name {
+  display: block;
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--primary);
+}
+
+.qr-user-email {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--gray-400);
+}
+
+.qr-code-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 24px 0;
+}
+
+.qr-code-container {
+  background: #fff;
+  padding: 20px;
+  border-radius: 16px;
+  border: 2px solid var(--gray-100);
+  display: inline-block;
+}
+
+.qr-details {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--gray-100);
+}
+
+.qr-detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--gray-50);
+}
+
+.qr-detail-row:last-child { border-bottom: none; }
+
+.qr-detail-label {
+  font-size: 0.9rem;
+  color: var(--gray-500);
+}
+
+.qr-detail-value {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--primary);
+  font-family: monospace;
+}
+
+.qr-status {
+  font-weight: 600;
+  font-size: 0.88rem;
+}
+
+.qr-status.active { color: var(--accent-dark); }
+
+/* Instructions */
+.qr-instructions {
+  background: #fff;
+  border-radius: 20px;
+  padding: 28px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+
+.qr-instructions h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 20px;
+}
+
+.instruction-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.instruction-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.step-num {
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 0.85rem;
+  flex-shrink: 0;
+}
+
+.instruction-step h4 {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--primary);
+  margin-bottom: 2px;
+}
+
+.instruction-step p {
+  font-size: 0.85rem;
+  color: var(--gray-400);
+}

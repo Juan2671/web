@@ -1,0 +1,200 @@
+/* ============================================
+   GazFazt - Wallet Page Styles
+   ============================================ */
+.wallet-page { max-width: 800px; }
+
+.page-heading {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 24px;
+}
+
+/* Balance Card */
+.balance-main-card {
+  position: relative;
+  background: linear-gradient(135deg, #0a1628, #1a2940, #0f2240);
+  border-radius: 20px;
+  padding: 36px;
+  color: #fff;
+  overflow: hidden;
+  margin-bottom: 32px;
+}
+
+.balance-bg-pattern {
+  position: absolute;
+  top: -50px;
+  right: -50px;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0,214,143,0.15) 0%, transparent 70%);
+}
+
+.balance-content {
+  position: relative;
+  z-index: 1;
+}
+
+.balance-label {
+  display: block;
+  font-size: 0.9rem;
+  color: rgba(255,255,255,0.6);
+  margin-bottom: 8px;
+}
+
+.balance-amount {
+  display: block;
+  font-size: 2.8rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+
+.balance-user {
+  font-size: 0.9rem;
+  color: rgba(255,255,255,0.5);
+}
+
+/* Recharge Section */
+.section-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 16px;
+}
+
+.recharge-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  margin-bottom: 32px;
+}
+
+.preset-amounts {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.preset-btn {
+  padding: 14px;
+  border: 2px solid var(--gray-200);
+  border-radius: 12px;
+  background: var(--gray-50);
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--gray-700);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.preset-btn:hover {
+  border-color: var(--accent);
+  background: rgba(0,214,143,0.04);
+}
+
+.preset-btn.selected {
+  border-color: var(--accent);
+  background: rgba(0,214,143,0.1);
+  color: var(--accent-dark);
+}
+
+.custom-amount { margin-bottom: 20px; }
+
+.amount-input-wrap {
+  position: relative;
+}
+
+.currency-symbol {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-weight: 600;
+  color: var(--gray-400);
+  font-size: 1.1rem;
+}
+
+.amount-input {
+  padding-left: 36px;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.spinner {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border: 2px solid rgba(0,0,0,0.2);
+  border-top-color: var(--primary);
+  border-radius: 50%;
+  animation: spin 0.6s linear infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* History */
+.history-section { margin-top: 8px; }
+
+.empty-state {
+  text-align: center;
+  padding: 48px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.empty-icon { font-size: 3rem; display: block; margin-bottom: 12px; }
+.empty-state p { color: var(--gray-400); }
+
+.transactions-table {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  overflow: hidden;
+}
+
+.txn-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 24px;
+  border-bottom: 1px solid var(--gray-100);
+  transition: background var(--transition-fast);
+}
+
+.txn-row:last-child { border-bottom: none; }
+.txn-row:hover { background: var(--gray-50); }
+
+.txn-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.txn-icon.recharge { background: rgba(0,214,143,0.1); color: var(--accent-dark); }
+.txn-icon.payment { background: rgba(255,61,113,0.1); color: var(--danger); }
+
+.txn-info { flex: 1; display: flex; flex-direction: column; }
+
+.txn-desc { font-weight: 500; font-size: 0.9rem; color: var(--primary); }
+
+.txn-meta { font-size: 0.78rem; color: var(--gray-400); margin-top: 2px; }
+
+.txn-amount { font-weight: 700; font-size: 0.95rem; white-space: nowrap; }
+.txn-amount.positive { color: var(--accent-dark); }
+.txn-amount.negative { color: var(--danger); }
+
+@media (max-width: 580px) {
+  .preset-amounts { grid-template-columns: repeat(2, 1fr); }
+  .balance-amount { font-size: 2rem; }
+}
